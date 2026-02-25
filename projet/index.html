@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Dashboard E-Commerce</title>
+    </head>
+    <body>
+        <header>
+            <h1>Dashboard E-Commerce</h1>
+            <div class="recherche">
+                <label for="searchInput">Recherche par nom :</label>
+                <input type="text" id="searchInput" class="text" placeholder="Ex: iPhone...">
+            </div>
+            <div class="filtre">
+                <span>Filtres :</span>
+                <div class="button">
+                    <button class="but1">Tous les produits</button>
+                    <button class="but2">Nom A→Z</button>
+                    <button class="but3">Catégorie</button>
+                    <button class="but4">Rating &gt; 4</button>
+                    <button class="but5">Prix croissant</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="zoneAffichage">
+                <ul class="produit"></ul>
+            </div>
+            <h2 class="prixM"></h2>
+        </main>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
